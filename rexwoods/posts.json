@@ -37,5 +37,25 @@
       "en": "This is a gift for my grandmother, who loves robins very much.",
       "it": "Questo è un regalo per mia nonna, alla quale piacciono molto i pettirosso."
     }
+  },
+  {
+    "date": "2026-06-30",
+    "dir": "posts/2026-06-a-little-flower-for-my-love/",
+    "photos": [
+      "1.jpg",
+      "2.jpg"
+    ],
+    "title": {
+      "en": "A little flower for my love",
+      "it": "Un piccolo fiore per la mia ragazza"
+    },
+    "wood": {
+      "en": "Linden",
+      "it": "Tiglio"
+    },
+    "text": {
+      "en": "To try my hand at something more detailed, I tried making a flower; it came out a bit square. But since I was a beginner, it was appreciated anyway. 👍",
+      "it": "Per cimentarmi in qualcosa di più dettagliato, ho provato a realizzare un fiore; è venuto fuori un po' squadrato. Ma, dato che ero alle prime armi, è stato comunque apprezzato. 👍"
+    }
   }
 ]
