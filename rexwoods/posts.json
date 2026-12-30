@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-25",
+    "dir": "posts/2026-12-nike-logo/",
+    "photos": [
+      "1.jpg",
+      "2.jpg"
+    ],
+    "title": {
+      "en": "Nike logo",
+      "it": "Logo Nike"
+    },
+    "wood": {
+      "en": "Olive",
+      "it": "Ulivo"
+    },
+    "text": {
+      "en": "A little Christmas present for my brother. He likes to decorate with brands and other things like that",
+      "it": "Un piccolo regalo per mio fratello a cui piace decorare con brands e altre cose simili"
+    }
+  },
+  {
     "date": "2026-10-31",
     "dir": "posts/2026-10-first-experiences-with-the-pyrography/",
     "photos": [
