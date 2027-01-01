@@ -114,4 +114,4 @@ stiefkind (CC0); source code by Markus Spiske (CC0). Full credits are on the pag
 The code and text are mine. If something here is useful to you, feel free to take inspiration,
 but please don’t copy the site as a whole.
 
-<p align="center"><sub>© 2026 Andrea Faveri · <a href="https://github.com/RexSAS">@RexSAS</a></sub></p>
+<p align="center"><sub>© 2027 Andrea Faveri · <a href="https://github.com/RexSAS">@RexSAS</a></sub></p>

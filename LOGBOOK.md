@@ -7,7 +7,7 @@ from the `main` branch of `RexSAS/RexSAS.github.io`. It's served at https://rxsa
 This is the project's logbook: it's updated after every change. The presentation of the
 repo is in `README.md`.
 
-## Current state (2026-10-22)
+## Current state (2027-01-01)
 
 **Status:** live. The minimal rebuild was committed (`21d563c`) and pushed to `main` on
 2026-10-22, replacing the previous site; GitHub Pages built it and https://rxsas.it serves it.
@@ -69,7 +69,7 @@ The previous local draft ("dark room") is archived outside the repo in
    newest first. Hovering a row dims the others and fades its photo in behind that row:
    80% of the row width, as tall as the photo's own proportions, centred on the row,
    with soft fades on all four edges (it slides from row to row as the pointer moves), darkened (`brightness(0.32)`) so the photo stays readable, cross-fading between two layers. Rows with a
-   GitHub link get a small ↗. Entries: CS degree (Now), Karvo (2026),
+   link get a small ↗. Entries: CS degree (Now), Karvo (2026, links to karvo.rxsas.it),
    CyberChallenge.IT tutor (since 2024), The Oregon Thoughts CTF challenge (2024), high school diploma (2024),
    national final in Turin (2023), local round 4th of 20 (2023), started writing code (2016). Left out on purpose: Lab2Go,
    the escape-room site, the AriostOrienta talks, the BLSD certificate, Minecraft.
@@ -109,7 +109,7 @@ The previous local draft ("dark room") is archived outside the repo in
 6. **Footer** (`#contact`): a small closing block under a hairline, lighter than a section.
    Left: "Say hi" (Manrope Light, ~2.5rem) and the email (grey, underline on hover). Right:
    GitHub, Instagram, Discord (copies `rexsas`, shows "copied") and Telegram, each a tiny
-   grey label over the handle. Bottom line: © 2026 Andrea Faveri and "Top ↑".
+   grey label over the handle. Bottom line: © 2027 Andrea Faveri and "Top ↑".
 
 ### Files
 - `index.html`: the page.
@@ -140,7 +140,8 @@ The previous local draft ("dark room") is archived outside the repo in
 
 ### Content rules
 - No phone number, home address or private or personal life details on the site.
-- The CV is downloadable from `cv.html`. To update it, replace `assets/Andrea_Faveri_CV_2026.pdf` and re-render the image:
+- The CV is downloadable from `cv.html` (source: `~/Documents/miei/cv.html`, printed to PDF with headless Chrome). The
+  files keep their 2026 names so old links work; the download is saved as 2027. To update it, replace `assets/Andrea_Faveri_CV_2026.pdf` and re-render the image:
   `pdftoppm -png -r 220 -singlefile assets/Andrea_Faveri_CV_2026.pdf assets/cv-2026`
 - No blog, no per-project pages and no "uses" page for now.
 - No woodworking: it may get its own site later.
@@ -179,6 +180,13 @@ The previous local draft ("dark room") is archived outside the repo in
 - [x] Minimal rebuild, step 1: Greetings, About (placeholder text) and Toolbox (2026-10-21)
 
 ## Changelog
+- **2027-01-01:** CV updated: Karvo is on Google Play, iPhone and PC, links to karvo.rxsas.it, and
+  no longer says "no tracking" (the iPhone app has optional usage statistics). Phone number removed. Page label 2027.
+- **2027-01-01:** December update. The Karvo row now says it's on Google Play, iPhone and PC and
+  links to karvo.rxsas.it instead of GitHub; its photo is a new screenshot of the README header
+  (new logo, v4.3.3). The Kotlin tooltip no longer says "Android app". Footers say © 2027.
+  `i18n.js` and the Karvo photo are linked with `?v=20270101`, to get past Cloudflare's 4-hour
+  cache: bump it when they change.
 - **2026-10-29:** history rewritten to drop the two raw certificate scans (one showed the codice
   fiscale): `7896a7b` removed, later commits re-hashed, force-pushed. GitHub still serves the old
   commits by ID until GitHub Support purges them (request pending).

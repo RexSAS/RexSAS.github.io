@@ -20,13 +20,13 @@
 <main class="cv">
   <div class="cv-head">
     <div>
-      <p class="trace-label">CV · 2026</p>
+      <p class="trace-label">CV · 2027</p>
       <h1 class="soon-title">Curriculum Vitae</h1>
     </div>
-    <a class="cv-dl" href="assets/Andrea_Faveri_CV_2026.pdf?v=2026-10-24" download>Download PDF ↓</a>
+    <a class="cv-dl" href="assets/Andrea_Faveri_CV_2026.pdf?v=2027-01-01" download="Andrea_Faveri_CV_2027.pdf">Download PDF ↓</a>
   </div>
   <!-- An image, not an embedded PDF: no viewer chrome, and phones show it too. Re-render with pdftoppm when the PDF changes, and bump ?v= on both links so Cloudflare drops its cached copy -->
-  <img class="cv-page" src="assets/cv-2026.png?v=2026-10-24" width="1818" height="2573" alt="Andrea Faveri’s CV, one page. The same content is in the PDF download.">
+  <img class="cv-page" src="assets/cv-2026.png?v=2027-01-01" width="1818" height="2573" alt="Andrea Faveri’s CV, one page. The same content is in the PDF download.">
 
 </main>
 
@@ -67,7 +67,7 @@
     }).then(function (b) {
       var a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([b], { type: 'application/octet-stream' }));
-      a.download = 'Andrea_Faveri_CV_2026.pdf';
+      a.download = 'Andrea_Faveri_CV_2027.pdf';
       document.body.appendChild(a);
       a.click();
       a.remove();
